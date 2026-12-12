@@ -44,7 +44,7 @@ The analysis points to questions worth investigating. It doesn't establish that 
 
 ## Explore my work
 
-- [Python notebook — complete analysis](employee_attrition_analysis.ipynb)
+- [Python notebook complete analysis](employee_attrition_analysis.ipynb)
 - [Overtime comparison chart](images/overtime_attrition.png)
 - [Adjusted odds ratio chart](images/overtime_adjusted_odds.png)
 - [Python dependencies](requirements.txt)
@@ -61,7 +61,7 @@ I carried out this analysis for my **Research Methods in Analytics** module at *
 
 I presented my work to **Stephen Nolan**, my Research Methods lecturer, and answered his questions about why I chose logistic regression. Explaining the comparison with OLS was one of the ways I defended my modelling approach.
 
-The project helped me practise not just finding patterns, but explaining why I used a method and what its results can—and cannot—tell us.
+The project helped me practise not just finding patterns, but explaining why I used a method and what its results can and cannot tell us.
 
 ---
 
