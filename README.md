@@ -30,7 +30,9 @@ The odds ratio refers to **odds**, not a 7.34-fold increase in probability. Thes
 
 ## How I approached the analysis
 
-I checked and explored the data, compared attrition across groups and used logistic regression to examine several variables together. I compared six model specifications rather than relying on one result.
+I checked and explored the data, compared attrition across groups and used logistic regression to examine several variables together.
+
+I compared six regression models to see whether the relationship changed as I introduced other variables. The overtime odds ratio ranged from approximately 5.3 to 8.6 across the models.
 
 ### Why logistic regression?
 
